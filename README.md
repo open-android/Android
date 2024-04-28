@@ -1,76 +1,71 @@
-## GitHub上最火的Android开源项目持续更新中.....
+## GitHub上最火的Android 面向MVVM模式编程学习.....
 
-*  github最大的痛点在于，拿到开源项目不会用，导入各种报错，readme看不懂，推荐给大家一个链接，所有的 项目都亲测没有问题并且全部配置了详细的步骤和配套视频进行解说，欢迎大家star。
+*  github最大的痛点在于，开源项目不会用，导入各种报错，推荐给大家些链接。
   
-* 项目地址：[https://github.com/open-android/Android](https://github.com/open-android/Android)
+* 学习地址：* 项目地址：[https://github.com/open-android/Android]()
 
-* 欢迎关注微信公众号、长期为您推荐优秀博文、开源项目、视频
-
-* 微信公众号名称 ： Android干货程序员
-
-![](http://oi5nqn6ce.bkt.clouddn.com/itheima/booster/code/qrcode.png)
 
 ### Kotlin视频学习
 
-* 01-课程介绍
+* 01-使用 Kotlin 开发 Android 应用
 
-http://www.365yg.com/item/6445599306496868878/
+https://developer.android.google.cn/kotlin?hl=zh-cn
 
-* 02_kotlin学习方法
+* 02_Android 的 Kotlin 优先方法
 
-http://www.365yg.com/item/6445599300020863502/
+https://developer.android.google.cn/kotlin/first?hl=zh-cn
 
-* 03_kotlin选好教练车
+* 03_学习 Kotlin 编程语言
 
-http://www.365yg.com/item/6445599302214484494/
+https://developer.android.google.cn/kotlin/learn?hl=zh-cn
 
-* 04_kotlin你好世界
+* 04_在 Android 开发中使用常见的 Kotlin 模式
 
-http://www.365yg.com/item/6445599304320025102/
+https://developer.android.google.cn/kotlin/common-patterns?hl=zh-cn
 
-* 05_kotlin变量与输出
+* 05_Kotlin 样式指南
 
-http://www.365yg.com/item/6445599310758281741/
+https://developer.android.google.cn/kotlin/style-guide?hl=zh-cn
 
-* 06_kotlin二进制基础
+* 06_Kotlin 使用入门方面的其他资源
 
-http://www.365yg.com/item/6445599308682101262/
+https://developer.android.google.cn/kotlin/getting-started-resources?hl=zh-cn
 
-* 07_kotlin变量和常量 类型推断
+* 07_Android 上的 Kotlin 协程
 
-http://www.365yg.com/item/6445599315044860429/
+https://developer.android.google.cn/kotlin/coroutines?hl=zh-cn
 
-* 08_kotlin变量取值范围
+* 08_利用 Kotlin 协程提升应用性能
 
-http://www.365yg.com/item/6445599360783745550/
+https://developer.android.google.cn/kotlin/coroutines/coroutines-adv?hl=zh-cn
 
-* 09_kotlin函数入门
+* 09_在 Android 中使用协程的最佳实践
 
-http://www.365yg.com/item/6445599317150401037/
+https://developer.android.google.cn/kotlin/coroutines/coroutines-best-practices?hl=zh-cn
 
-* 10_kotlin语言boolean
+* 10_Android 上的 Kotlin 数据流
 
-http://www.365yg.com/item/6445599312981262862/
+https://developer.android.google.cn/kotlin/flow?hl=zh-cn
 
-* 11_kotlin命令行交互式终端
+* 11_StateFlow 和 SharedFlow
 
-http://www.365yg.com/item/6445601227924308494/
+https://developer.android.google.cn/kotlin/flow/stateflow-and-sharedflow?hl=zh-cn
 
-* 12_kotlin函数加强
+* 12_Parcelable 实现生成器
 
-http://www.365yg.com/item/6445601229983711757/
+https://developer.android.google.cn/kotlin/parcelize?hl=zh-cn
 
-* 13_kotlin函数作业讲解
+* 13_Kotlin 多平台
 
-http://www.365yg.com/item/6445601232097640974/
+https://developer.android.google.cn/kotlin/multiplatform?hl=zh-cn
 
 * 14_kotlin字符串模版
 
 http://www.365yg.com/item/6445601234282873357/
 
-* 15_kotlin条件控制if和else
+* 15_团队中采用 Kotlin
 
-http://www.365yg.com/item/6445601236556186126/
+https://developer.android.google.cn/kotlin/adopt-for-large-teams?hl=zh-cn
 
 * 16_kotlin字符串比较
 
